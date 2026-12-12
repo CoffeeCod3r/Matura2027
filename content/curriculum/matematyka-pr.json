@@ -1,0 +1,294 @@
+{
+  "subject": "matematyka-pr",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Liczby rzeczywiste i indukcja",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Indukcja matematyczna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Wartość bezwzględna, równania i nierówności z modułem",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Logarytmy: własności i równania logarytmiczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Wielomiany i funkcje wymierne",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Dzielenie wielomianów, twierdzenie Bézouta",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Pierwiastki wymierne wielomianu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Równania i nierówności wielomianowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.4",
+          "title": "Funkcje wymierne, równania i nierówności wymierne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Równania i nierówności z parametrem",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Funkcja kwadratowa z parametrem, wzory Viète'a",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Równania i nierówności z wartością bezwzględną i parametrem",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Funkcje",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Złożenie funkcji, funkcja odwrotna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Funkcje wykładnicza i logarytmiczna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Przekształcenia wykresów, parzystość i nieparzystość",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Ciągi i granice",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Granica ciągu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Szereg geometryczny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Ciągi arytmetyczne i geometryczne w zadaniach rozszerzonych",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "6",
+      "title": "Trygonometria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "6.1",
+          "title": "Funkcje trygonometryczne dowolnego kąta, miara łukowa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.2",
+          "title": "Wzory redukcyjne i wzory na sumę i różnicę kątów",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.3",
+          "title": "Równania i nierówności trygonometryczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "7",
+      "title": "Planimetria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "7.1",
+          "title": "Twierdzenie sinusów i cosinusów",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.2",
+          "title": "Okręgi wpisane i opisane, czworokąty",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.3",
+          "title": "Dowody geometryczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "8",
+      "title": "Geometria analityczna",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "8.1",
+          "title": "Prosta i okrąg na płaszczyźnie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "8.2",
+          "title": "Wzajemne położenie prostej i okręgu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "8.3",
+          "title": "Przekształcenia geometryczne (symetrie, przesunięcia, jednokładność)",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "9",
+      "title": "Stereometria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "9.1",
+          "title": "Kąty między prostymi i płaszczyznami",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.2",
+          "title": "Objętości i pola brył",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.3",
+          "title": "Przekroje brył",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "10",
+      "title": "Kombinatoryka i rachunek prawdopodobieństwa",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "10.1",
+          "title": "Permutacje, kombinacje, wariacje",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "10.2",
+          "title": "Prawdopodobieństwo warunkowe i całkowite, twierdzenie Bayesa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "10.3",
+          "title": "Schemat Bernoulliego",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "10.4",
+          "title": "Zmienna losowa, wartość oczekiwana, odchylenie standardowe",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "11",
+      "title": "Rachunek różniczkowy",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "11.1",
+          "title": "Granica funkcji i ciągłość",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "11.2",
+          "title": "Pochodna funkcji i jej interpretacja",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "11.3",
+          "title": "Badanie przebiegu zmienności funkcji, ekstrema",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "11.4",
+          "title": "Zadania optymalizacyjne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

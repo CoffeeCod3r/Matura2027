@@ -1,0 +1,228 @@
+{
+  "subject": "polski-pp",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Kształcenie literackie i kulturowe",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Czytanie i interpretacja utworów literackich",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Rodzaje i gatunki literackie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Środki stylistyczne i poetyka tekstu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.4",
+          "title": "Konteksty interpretacyjne (historyczny, biograficzny, filozoficzny, kulturowy)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.5",
+          "title": "Motywy literackie i toposy",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.6",
+          "title": "Tradycja biblijna i antyczna",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Epoki literackie i lektury obowiązkowe",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Starożytność",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Średniowiecze",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Renesans",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.4",
+          "title": "Barok",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.5",
+          "title": "Oświecenie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.6",
+          "title": "Romantyzm",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.7",
+          "title": "Pozytywizm",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.8",
+          "title": "Młoda Polska",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.9",
+          "title": "Dwudziestolecie międzywojenne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.10",
+          "title": "Literatura wojny i okupacji",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.11",
+          "title": "Literatura współczesna (po 1945 r.)",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Kształcenie językowe",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Fleksja i składnia",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Słownictwo, frazeologia, znaczenia wyrazów",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Style i odmiany języka",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Ortografia i interpunkcja",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.5",
+          "title": "Błędy językowe i poprawność",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.6",
+          "title": "Komunikacja, perswazja i manipulacja językowa",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Czytanie tekstów nieliterackich",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Główna myśl, struktura i funkcja tekstu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Argumenty, tezy i sposoby ich uzasadniania",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Teksty naukowe i publicystyczne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.4",
+          "title": "Teksty z materiałem graficznym",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Tworzenie wypowiedzi pisemnych",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Rozprawka (wypowiedź argumentacyjna)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Interpretacja tekstu poetyckiego",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Kompozycja i spójność wypowiedzi",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.4",
+          "title": "Poprawność językowa i ortograficzna",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "subject": "angielski-pp",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Słuchanie",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Rozumienie głównej myśli nagrania",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Wyszukiwanie szczegółowych informacji",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Rozpoznawanie intencji i postaw nadawcy",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Czytanie",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Określanie głównej myśli tekstu i jego części",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Wyszukiwanie informacji szczegółowych",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Rozpoznawanie związków między częściami tekstu",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Znajomość środków językowych",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Czasy gramatyczne (Present, Past, Future, Perfect)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Strona bierna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Okresy warunkowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Mowa zależna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.5",
+          "title": "Czasowniki modalne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.6",
+          "title": "Przedimki, rzeczowniki i zaimki",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.7",
+          "title": "Przymiotniki, przysłówki i stopniowanie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.8",
+          "title": "Przyimki i wyrażenia przyimkowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.9",
+          "title": "Słowotwórstwo",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Wypowiedź pisemna",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "E-mail lub wiadomość nieformalna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Wpis na blogu lub opis wydarzenia",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Spójność, styl i poprawność",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Tematy leksykalne",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Człowiek, dom i życie rodzinne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Szkoła, praca i edukacja",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Żywienie, zakupy i usługi",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.4",
+          "title": "Podróżowanie i turystyka",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.5",
+          "title": "Kultura, sport i czas wolny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.6",
+          "title": "Zdrowie, nauka i technika",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.7",
+          "title": "Świat przyrody i państwo",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "subject": "informatyka-pr",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Algorytmika i struktury danych",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Zapis i analiza algorytmów",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Sortowanie i wyszukiwanie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Rekurencja i algorytmy dziel i zwyciężaj",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.4",
+          "title": "Algorytmy na liczbach (NWD, liczby pierwsze, systemy liczbowe)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.5",
+          "title": "Algorytmy tekstowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.6",
+          "title": "Złożoność obliczeniowa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.7",
+          "title": "Struktury danych (stos, kolejka, drzewa, grafy)",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Programowanie",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Zmienne, instrukcje warunkowe i pętle",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Funkcje i procedury",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Tablice, listy i słowniki",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.4",
+          "title": "Obsługa plików i danych wejściowych",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.5",
+          "title": "Programowanie obiektowe (podstawy)",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Bazy danych i SQL",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Modele danych i relacje",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Zapytania SELECT, filtrowanie i sortowanie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Złączenia i grupowanie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Funkcje agregujące i podzapytania",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Arkusz kalkulacyjny",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Formuły i funkcje",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Funkcje wyszukiwania i warunkowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Tabele przestawne i wykresy",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Reprezentacja informacji i logika",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Systemy liczbowe i arytmetyka binarna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Kodowanie znaków, obrazów i dźwięku",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Algebra Boole'a i bramki logiczne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.4",
+          "title": "Kompresja i kryptografia",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "6",
+      "title": "Komputery, sieci i bezpieczeństwo",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "6.1",
+          "title": "Budowa komputera i systemy operacyjne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.2",
+          "title": "Sieci komputerowe i protokoły",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.3",
+          "title": "Bezpieczeństwo, prywatność i prawo",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

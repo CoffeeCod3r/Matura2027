@@ -1,0 +1,181 @@
+{
+  "subject": "angielski-pr",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Słuchanie",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Rozumienie głównej myśli i szczegółów (poziom B2)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Rozpoznawanie postaw, opinii i intencji mówiących",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Wnioskowanie na podstawie nagrania",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Czytanie",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Rozumienie tekstów autentycznych (artykuły, felietony)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Rozpoznawanie struktury i spójności tekstu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Wnioskowanie i rozumienie sensu przenośnego",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Użycie języka",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Transformacje zdań",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Uzupełnianie luk tekstu (struktura i leksyka)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Słowotwórstwo",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Tłumaczenie fragmentów na język angielski",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Gramatyka rozszerzona",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Inwersja i emfaza",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Czasy przeszłe i Perfect w złożonych kontekstach",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Okresy warunkowe mieszane i wishes",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.4",
+          "title": "Mowa zależna i czasowniki wprowadzające",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.5",
+          "title": "Strona bierna i konstrukcje przyczynowe (causative)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.6",
+          "title": "Imiesłowy i konstrukcje bezokolicznikowe",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Wypowiedź pisemna",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Rozprawka",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "List formalny lub artykuł",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Spójność, rejestr i bogactwo językowe",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "6",
+      "title": "Leksyka tematyczna rozszerzona",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "6.1",
+          "title": "Frazy i czasowniki frazowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.2",
+          "title": "Kolokacje i idiomy",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.3",
+          "title": "Słownictwo tematyczne (praca, nauka, społeczeństwo, środowisko)",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

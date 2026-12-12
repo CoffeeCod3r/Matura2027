@@ -1,0 +1,104 @@
+[
+  {
+    "id": "mat-pp-typy-001",
+    "topic": "matematyka-pp/4.3",
+    "type": "open_short",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Na rysunku przedstawiono wykres funkcji liniowej $f$. Podaj miejsce zerowe tej funkcji.",
+      "answerFormat": "number",
+      "assets": [{ "url": "matematyka-pp/wykres-x-minus-2.svg", "alt": "Prosta rosnąca przechodząca przez punkty (0, -2) i (2, 0)" }]
+    },
+    "answer_key": { "accepted": ["2"], "solution": "Wykres przecina oś $OX$ w punkcie $(2, 0)$, więc $x_0 = 2$." },
+    "explanation": "Miejsce zerowe to argument, dla którego $f(x) = 0$ — punkt przecięcia z osią $OX$."
+  },
+  {
+    "id": "mat-pp-typy-002",
+    "topic": "matematyka-pp/4.3",
+    "type": "closed_multi",
+    "difficulty": 2,
+    "max_points": 2,
+    "content": {
+      "prompt": "Zaznacz **wszystkie** funkcje rosnące.",
+      "options": [
+        { "id": "a", "text": "$f(x) = 2x - 1$" },
+        { "id": "b", "text": "$g(x) = -x + 4$" },
+        { "id": "c", "text": "$h(x) = \\tfrac{1}{2}x$" },
+        { "id": "d", "text": "$k(x) = 7$" }
+      ]
+    },
+    "answer_key": { "correct": ["a", "c"] },
+    "explanation": "Funkcja liniowa $y = ax + b$ jest rosnąca, gdy $a > 0$: tu $a = 2$ oraz $a = \\tfrac{1}{2}$."
+  },
+  {
+    "id": "mat-pp-typy-003",
+    "topic": "matematyka-pp/4.3",
+    "type": "true_false",
+    "difficulty": 2,
+    "max_points": 3,
+    "content": {
+      "prompt": "Dla funkcji $f(x) = -2x + 6$ oceń prawdziwość stwierdzeń.",
+      "statements": [
+        { "id": "1", "text": "Funkcja $f$ jest malejąca." },
+        { "id": "2", "text": "Miejscem zerowym jest $x = -3$." },
+        { "id": "3", "text": "Wykres przecina oś $OY$ w punkcie $(0, 6)$." }
+      ]
+    },
+    "answer_key": {
+      "verdicts": [
+        { "id": "1", "value": true },
+        { "id": "2", "value": false },
+        { "id": "3", "value": true }
+      ]
+    },
+    "explanation": "$a = -2 < 0$; $-2x + 6 = 0 \\Rightarrow x = 3$; $f(0) = 6$."
+  },
+  {
+    "id": "mat-pp-typy-004",
+    "topic": "matematyka-pp/4.3",
+    "type": "matching",
+    "difficulty": 2,
+    "max_points": 3,
+    "content": {
+      "prompt": "Dopasuj do każdej funkcji jej miejsce zerowe.",
+      "left": [
+        { "id": "1", "text": "$f(x) = x - 5$" },
+        { "id": "2", "text": "$g(x) = 2x + 4$" },
+        { "id": "3", "text": "$h(x) = -3x + 9$" }
+      ],
+      "right": [
+        { "id": "a", "text": "$-2$" },
+        { "id": "b", "text": "$3$" },
+        { "id": "c", "text": "$5$" },
+        { "id": "d", "text": "$9$" }
+      ]
+    },
+    "answer_key": {
+      "pairs": [
+        { "left": "1", "right": "c" },
+        { "left": "2", "right": "a" },
+        { "left": "3", "right": "b" }
+      ]
+    },
+    "explanation": "Rozwiązujemy równania $f(x) = 0$: $x = 5$, $x = -2$, $x = 3$."
+  },
+  {
+    "id": "mat-pp-typy-005",
+    "topic": "matematyka-pp/4.3",
+    "type": "open_long",
+    "difficulty": 3,
+    "max_points": 3,
+    "content": {
+      "prompt": "Wyznacz wzór funkcji liniowej, której wykres przechodzi przez punkty $A = (1, 3)$ i $B = (3, 7)$. Zapisz obliczenia."
+    },
+    "answer_key": {
+      "rubric": [
+        { "criterion": "Obliczenie współczynnika kierunkowego $a = \\dfrac{7 - 3}{3 - 1} = 2$.", "points": 1 },
+        { "criterion": "Wyznaczenie wyrazu wolnego $b$ z podstawienia punktu, np. $3 = 2 \\cdot 1 + b$.", "points": 1 },
+        { "criterion": "Poprawny wzór $f(x) = 2x + 1$.", "points": 1 }
+      ],
+      "modelAnswer": "$a = \\dfrac{7-3}{3-1} = 2$. Z punktu $A$: $3 = 2\\cdot 1 + b$, więc $b = 1$.\n\nOdpowiedź: $f(x) = 2x + 1$."
+    },
+    "explanation": "Współczynnik kierunkowy wyznaczamy ze wzoru na nachylenie prostej przez dwa punkty, a $b$ — z podstawienia jednego z nich."
+  }
+]

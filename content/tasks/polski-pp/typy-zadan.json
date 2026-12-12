@@ -1,0 +1,49 @@
+[
+  {
+    "id": "pol-pp-typy-001",
+    "topic": "polski-pp/5.1",
+    "type": "essay",
+    "difficulty": 3,
+    "max_points": 6,
+    "content": {
+      "prompt": "Napisz rozprawkę, w której rozstrzygniesz, czy współczesny człowiek potrzebuje wzorców osobowych. Odwołaj się do podanego fragmentu, całego utworu wybranego z listy lektur obowiązkowych oraz innego tekstu kultury.",
+      "form": "rozprawka",
+      "minWords": 200
+    },
+    "answer_key": {
+      "criteria": [
+        {
+          "id": "temat",
+          "name": "Realizacja tematu i teza",
+          "maxPoints": 2,
+          "descriptors": [
+            { "points": 2, "description": "Jasna teza, rozstrzygnięcie problemu, uwzględnione wszystkie wskazane konteksty." },
+            { "points": 1, "description": "Teza niepełna lub część kontekstów pominięta." },
+            { "points": 0, "description": "Brak tezy lub praca nie dotyczy tematu." }
+          ]
+        },
+        {
+          "id": "kompozycja",
+          "name": "Kompozycja i spójność",
+          "maxPoints": 2,
+          "descriptors": [
+            { "points": 2, "description": "Wstęp, rozwinięcie i zakończenie; logiczny układ argumentów." },
+            { "points": 1, "description": "Kompozycja z usterkami." },
+            { "points": 0, "description": "Brak uporządkowania wypowiedzi." }
+          ]
+        },
+        {
+          "id": "jezyk",
+          "name": "Język i styl",
+          "maxPoints": 2,
+          "descriptors": [
+            { "points": 2, "description": "Język poprawny, styl odpowiedni do formy." },
+            { "points": 1, "description": "Nieliczne błędy językowe lub stylistyczne." },
+            { "points": 0, "description": "Liczne błędy utrudniające zrozumienie." }
+          ]
+        }
+      ]
+    },
+    "explanation": "Pamiętaj o tezie we wstępie, argumentach z przykładami z tekstów i wniosku w zakończeniu."
+  }
+]

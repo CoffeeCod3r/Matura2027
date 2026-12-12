@@ -1,0 +1,41 @@
+[
+  {
+    "id": "inf-pr-typy-001",
+    "topic": "informatyka-pr/2.1",
+    "type": "code",
+    "difficulty": 2,
+    "max_points": 3,
+    "content": {
+      "prompt": "Napisz program, który wczyta liczbę całkowitą $n$ i wypisze sumę liczb od $1$ do $n$.",
+      "language": "python",
+      "starterCode": "n = int(input())\n# Twój kod\n"
+    },
+    "answer_key": {
+      "tests": [
+        { "input": "1", "expectedOutput": "1" },
+        { "input": "10", "expectedOutput": "55" },
+        { "input": "100", "expectedOutput": "5050", "hidden": true }
+      ],
+      "referenceSolution": "n = int(input())\nprint(n * (n + 1) // 2)"
+    },
+    "explanation": "Wzór na sumę ciągu arytmetycznego: $\\dfrac{n(n+1)}{2}$."
+  },
+  {
+    "id": "inf-pr-typy-002",
+    "topic": "informatyka-pr/3.2",
+    "type": "sql",
+    "difficulty": 2,
+    "max_points": 2,
+    "content": {
+      "prompt": "Wypisz imiona uczniów starszych niż 17 lat, alfabetycznie.",
+      "dialect": "sqlite",
+      "setupSql": "CREATE TABLE uczniowie (id INTEGER PRIMARY KEY, imie TEXT, wiek INTEGER);\nINSERT INTO uczniowie VALUES (1, 'Ola', 18), (2, 'Piotr', 16), (3, 'Ewa', 19);"
+    },
+    "answer_key": {
+      "expectedResult": { "columns": ["imie"], "rows": [["Ewa"], ["Ola"]] },
+      "orderMatters": true,
+      "referenceQuery": "SELECT imie FROM uczniowie WHERE wiek > 17 ORDER BY imie;"
+    },
+    "explanation": "Filtrujemy przez `WHERE wiek > 17` i sortujemy przez `ORDER BY imie`."
+  }
+]

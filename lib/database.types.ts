@@ -33,14 +33,14 @@ isOneToOne: false
                   ]
                 },"attempts": {
                   Row: {
-                    "created_at": string,"deadline_at": string | null,"exam_sheet_id": string | null,"id": string,"max_score": number | null,"mode": Database["public"]['Enums']["attempt_mode"],"score": number | null,"started_at": string,"subject_id": string,"submitted_at": string | null,"topic_id": string | null,"user_id": string
+                    "config": NonNullable<Json>,"created_at": string,"deadline_at": string | null,"exam_sheet_id": string | null,"id": string,"max_score": number | null,"mode": Database["public"]['Enums']["attempt_mode"],"score": number | null,"started_at": string,"subject_id": string,"submitted_at": string | null,"task_ids": (string)[],"topic_id": string | null,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"deadline_at"?: string | null,"exam_sheet_id"?: string | null,"id"?: string,"max_score"?: number | null,"mode": Database["public"]['Enums']["attempt_mode"],"score"?: number | null,"started_at"?: string,"subject_id": string,"submitted_at"?: string | null,"topic_id"?: string | null,"user_id"?: string
+                    "config"?: NonNullable<Json>,"created_at"?: string,"deadline_at"?: string | null,"exam_sheet_id"?: string | null,"id"?: string,"max_score"?: number | null,"mode": Database["public"]['Enums']["attempt_mode"],"score"?: number | null,"started_at"?: string,"subject_id": string,"submitted_at"?: string | null,"task_ids"?: (string)[],"topic_id"?: string | null,"user_id"?: string
                   }
                   Update: {
-                    "created_at"?: string,"deadline_at"?: string | null,"exam_sheet_id"?: string | null,"id"?: string,"max_score"?: number | null,"mode"?: Database["public"]['Enums']["attempt_mode"],"score"?: number | null,"started_at"?: string,"subject_id"?: string,"submitted_at"?: string | null,"topic_id"?: string | null,"user_id"?: string
+                    "config"?: NonNullable<Json>,"created_at"?: string,"deadline_at"?: string | null,"exam_sheet_id"?: string | null,"id"?: string,"max_score"?: number | null,"mode"?: Database["public"]['Enums']["attempt_mode"],"score"?: number | null,"started_at"?: string,"subject_id"?: string,"submitted_at"?: string | null,"task_ids"?: (string)[],"topic_id"?: string | null,"user_id"?: string
                   }
                   Relationships: [
                     {
@@ -55,6 +55,12 @@ isOneToOne: false
 isOneToOne: false
       referencedRelation: "subjects"
       referencedColumns: ["id"]
+    },{
+      foreignKeyName: "attempts_topic_id_fkey"
+      columns: ["topic_id"]
+isOneToOne: false
+      referencedRelation: "topic_content_counts"
+      referencedColumns: ["topic_id"]
     },{
       foreignKeyName: "attempts_topic_id_fkey"
       columns: ["topic_id"]
@@ -99,20 +105,26 @@ isOneToOne: false
       foreignKeyName: "cards_topic_id_fkey"
       columns: ["topic_id"]
 isOneToOne: false
+      referencedRelation: "topic_content_counts"
+      referencedColumns: ["topic_id"]
+    },{
+      foreignKeyName: "cards_topic_id_fkey"
+      columns: ["topic_id"]
+isOneToOne: false
       referencedRelation: "topics"
       referencedColumns: ["id"]
     }
                   ]
                 },"exam_sheet_tasks": {
                   Row: {
-                    "position": number,"sheet_id": string,"task_id": string
+                    "part": string | null,"position": number,"sheet_id": string,"task_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "position": number,"sheet_id": string,"task_id": string
+                    "part"?: string | null,"position": number,"sheet_id": string,"task_id": string
                   }
                   Update: {
-                    "position"?: number,"sheet_id"?: string,"task_id"?: string
+                    "part"?: string | null,"position"?: number,"sheet_id"?: string,"task_id"?: string
                   }
                   Relationships: [
                     {
@@ -131,14 +143,14 @@ isOneToOne: false
                   ]
                 },"exam_sheets": {
                   Row: {
-                    "created_at": string,"duration_min": number,"id": string,"published": boolean,"session": string | null,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"subject_id": string,"title": string,"year": number | null
+                    "aids": (string)[],"created_at": string,"duration_min": number,"formula_sheet": string | null,"id": string,"instructions": string | null,"published": boolean,"session": string | null,"slug": string | null,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"subject_id": string,"title": string,"year": number | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "created_at"?: string,"duration_min": number,"id"?: string,"published"?: boolean,"session"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id": string,"title": string,"year"?: number | null
+                    "aids"?: (string)[],"created_at"?: string,"duration_min": number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"session"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id": string,"title": string,"year"?: number | null
                   }
                   Update: {
-                    "created_at"?: string,"duration_min"?: number,"id"?: string,"published"?: boolean,"session"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id"?: string,"title"?: string,"year"?: number | null
+                    "aids"?: (string)[],"created_at"?: string,"duration_min"?: number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"session"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id"?: string,"title"?: string,"year"?: number | null
                   }
                   Relationships: [
                     {
@@ -165,7 +177,39 @@ isOneToOne: false
       foreignKeyName: "lessons_topic_id_fkey"
       columns: ["topic_id"]
 isOneToOne: false
+      referencedRelation: "topic_content_counts"
+      referencedColumns: ["topic_id"]
+    },{
+      foreignKeyName: "lessons_topic_id_fkey"
+      columns: ["topic_id"]
+isOneToOne: false
       referencedRelation: "topics"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"mistakes": {
+                  Row: {
+                    "first_missed_at": string,"id": string,"last_answer_id": string | null,"last_missed_at": string,"note": string | null,"resolved": boolean,"resolved_at": string | null,"task_id": string,"times_missed": number,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"task_id": string,"times_missed"?: number,"user_id"?: string
+                  }
+                  Update: {
+                    "first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"task_id"?: string,"times_missed"?: number,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "mistakes_last_answer_id_fkey"
+      columns: ["last_answer_id"]
+isOneToOne: false
+      referencedRelation: "answers"
+      referencedColumns: ["id"]
+    },{
+      foreignKeyName: "mistakes_task_id_fkey"
+      columns: ["task_id"]
+isOneToOne: false
+      referencedRelation: "tasks"
       referencedColumns: ["id"]
     }
                   ]
@@ -199,23 +243,35 @@ isOneToOne: false
       foreignKeyName: "tasks_topic_id_fkey"
       columns: ["topic_id"]
 isOneToOne: false
+      referencedRelation: "topic_content_counts"
+      referencedColumns: ["topic_id"]
+    },{
+      foreignKeyName: "tasks_topic_id_fkey"
+      columns: ["topic_id"]
+isOneToOne: false
       referencedRelation: "topics"
       referencedColumns: ["id"]
     }
                   ]
                 },"topics": {
                   Row: {
-                    "cke_code": string | null,"created_at": string,"description": string | null,"id": string,"parent_id": string | null,"position": number,"subject_id": string,"title": string
+                    "cke_code": string | null,"created_at": string,"description": string | null,"id": string,"needs_verification": boolean,"parent_id": string | null,"position": number,"subject_id": string,"title": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "cke_code"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"parent_id"?: string | null,"position"?: number,"subject_id": string,"title": string
+                    "cke_code"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"needs_verification"?: boolean,"parent_id"?: string | null,"position"?: number,"subject_id": string,"title": string
                   }
                   Update: {
-                    "cke_code"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"parent_id"?: string | null,"position"?: number,"subject_id"?: string,"title"?: string
+                    "cke_code"?: string | null,"created_at"?: string,"description"?: string | null,"id"?: string,"needs_verification"?: boolean,"parent_id"?: string | null,"position"?: number,"subject_id"?: string,"title"?: string
                   }
                   Relationships: [
                     {
+      foreignKeyName: "topics_parent_id_fkey"
+      columns: ["parent_id"]
+isOneToOne: false
+      referencedRelation: "topic_content_counts"
+      referencedColumns: ["topic_id"]
+    },{
       foreignKeyName: "topics_parent_id_fkey"
       columns: ["parent_id"]
 isOneToOne: false
@@ -232,7 +288,21 @@ isOneToOne: false
                 }
           }
           Views: {
-            "topic_mastery": {
+            "topic_content_counts": {
+                  Row: {
+                    "lesson_count": number | null,"task_count": number | null,"topic_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                           "lesson_count"?: never,"task_count"?: never,"topic_id"?: string | null
+                         }
+                        Update: {
+                           "lesson_count"?: never,"task_count"?: never,"topic_id"?: string | null
+                         }
+                        Relationships: [
+                    
+                  ]
+                },"topic_mastery": {
                   Row: {
                     "answers_counted": number | null,"mastery_pct": number | null,"topic_id": string | null,"user_id": string
                   }
@@ -243,7 +313,18 @@ isOneToOne: false
                 }
           }
           Functions: {
-            [_ in never]: never
+            "record_mistake":
+{ Args: { "p_answer_id": string,"p_task_id": string }; Returns: undefined
+                           },
+"resolve_mistake":
+{ Args: { "p_task_id": string }; Returns: undefined
+                           },
+"server_time":
+{ Args: Record<PropertyKey, never>; Returns: string
+                           },
+"start_exam":
+{ Args: { "p_sheet_id": string }; Returns: string
+                           }
           }
           Enums: {
             "attempt_mode": "topic_test"|"exam","graded_by": "auto"|"self"|"ai","task_source": "cke"|"ai"|"own","task_type": "closed_single"|"closed_multi"|"true_false"|"matching"|"open_short"|"open_long"|"essay"|"code"|"sql"

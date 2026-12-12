@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Wykres funkcji liniowej przecinającej oś X w punkcie 2">
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke="#ddd" stroke-width="1">
+    <path d="M40 10V230M80 10V230M120 10V230M160 10V230M200 10V230M240 10V230M280 10V230"/>
+    <path d="M20 20H300M20 60H300M20 100H300M20 140H300M20 180H300M20 220H300"/>
+  </g>
+  <g stroke="#222" stroke-width="1.5">
+    <path d="M20 140H305M120 235V8"/>
+  </g>
+  <path d="M110 230L270 70" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <circle cx="200" cy="140" r="4" fill="#dc2626"/>
+  <circle cx="120" cy="220" r="4" fill="#2563eb"/>
+  <g font-family="sans-serif" font-size="12" fill="#222">
+    <text x="300" y="156">x</text><text x="126" y="16">y</text>
+    <text x="196" y="130">2</text><text x="98" y="224">-2</text><text x="108" y="154">0</text>
+  </g>
+</svg>

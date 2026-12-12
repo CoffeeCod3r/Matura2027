@@ -1,0 +1,107 @@
+[
+  {
+    "id": "mat-pp-fliniowa-001",
+    "topic": "matematyka-pp/4.3",
+    "type": "closed_single",
+    "difficulty": 1,
+    "content": {
+      "prompt": "Funkcja liniowa $f(x) = -3x + 5$ jest:",
+      "options": [
+        { "id": "a", "text": "rosnąca" },
+        { "id": "b", "text": "malejąca" },
+        { "id": "c", "text": "stała" }
+      ]
+    },
+    "answer_key": { "correct": "b" },
+    "explanation": "Współczynnik kierunkowy $a = -3 < 0$, więc funkcja jest malejąca."
+  },
+  {
+    "id": "mat-pp-fliniowa-002",
+    "topic": "matematyka-pp/4.3",
+    "type": "open_short",
+    "difficulty": 1,
+    "content": {
+      "prompt": "Wyznacz miejsce zerowe funkcji $f(x) = 2x - 6$.",
+      "answerFormat": "number"
+    },
+    "answer_key": {
+      "accepted": ["3"],
+      "numericTolerance": 0,
+      "solution": "$2x - 6 = 0 \\Rightarrow x = 3$."
+    },
+    "explanation": "Rozwiązujemy $2x - 6 = 0$, stąd $x_0 = 3$."
+  },
+  {
+    "id": "mat-pp-fliniowa-003",
+    "topic": "matematyka-pp/4.3",
+    "type": "closed_single",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Do wykresu funkcji $f(x) = 2x + 1$ należy punkt:",
+      "options": [
+        { "id": "a", "text": "$(1, 2)$" },
+        { "id": "b", "text": "$(0, 1)$" },
+        { "id": "c", "text": "$(2, 4)$" },
+        { "id": "d", "text": "$(-1, 1)$" }
+      ]
+    },
+    "answer_key": { "correct": "b" },
+    "explanation": "$f(0) = 1$, więc punkt $(0, 1)$ leży na wykresie. Dla pozostałych: $f(1) = 3$, $f(2) = 5$, $f(-1) = -1$."
+  },
+  {
+    "id": "mat-pp-fliniowa-004",
+    "topic": "matematyka-pp/4.3",
+    "type": "true_false",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Dana jest funkcja $f(x) = -x + 4$. Oceń prawdziwość zdań.",
+      "statements": [
+        { "id": "1", "text": "Funkcja $f$ jest malejąca." },
+        { "id": "2", "text": "Wykres funkcji $f$ przecina oś $OY$ w punkcie $(0, 4)$." },
+        { "id": "3", "text": "Miejscem zerowym funkcji $f$ jest liczba $-4$." }
+      ]
+    },
+    "answer_key": {
+      "verdicts": [
+        { "id": "1", "value": true },
+        { "id": "2", "value": true },
+        { "id": "3", "value": false }
+      ]
+    },
+    "max_points": 3,
+    "explanation": "$a = -1 < 0$ (malejąca); $f(0) = 4$; z $-x + 4 = 0$ mamy $x_0 = 4$, a nie $-4$."
+  },
+  {
+    "id": "mat-pp-fliniowa-005",
+    "topic": "matematyka-pp/4.3",
+    "type": "open_short",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Wykres funkcji liniowej przechodzi przez punkty $(0, 2)$ i $(4, 10)$. Podaj jej współczynnik kierunkowy.",
+      "answerFormat": "number"
+    },
+    "answer_key": {
+      "accepted": ["2"],
+      "numericTolerance": 0,
+      "solution": "$a = \\dfrac{10 - 2}{4 - 0} = 2$."
+    },
+    "explanation": "$a = \\dfrac{y_2 - y_1}{x_2 - x_1} = \\dfrac{10 - 2}{4 - 0} = 2$."
+  },
+  {
+    "id": "mat-pp-fliniowa-006",
+    "topic": "matematyka-pp/4.3",
+    "type": "closed_multi",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Wskaż wszystkie funkcje rosnące.",
+      "options": [
+        { "id": "a", "text": "$f(x) = 2x - 1$" },
+        { "id": "b", "text": "$g(x) = -x + 3$" },
+        { "id": "c", "text": "$h(x) = 0{,}5x$" },
+        { "id": "d", "text": "$k(x) = 7$" }
+      ]
+    },
+    "answer_key": { "correct": ["a", "c"] },
+    "explanation": "Rosnące są funkcje o dodatnim współczynniku kierunkowym: $a = 2$ oraz $a = 0{,}5$."
+  }
+]

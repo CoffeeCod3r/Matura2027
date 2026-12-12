@@ -1,0 +1,341 @@
+{
+  "subject": "matematyka-pp",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Liczby rzeczywiste",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Liczby naturalne, całkowite i wymierne; podzielność",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Procenty i punkty procentowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Potęgi o wykładnikach całkowitych i wymiernych",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.4",
+          "title": "Pierwiastki i działania na pierwiastkach",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.5",
+          "title": "Notacja wykładnicza, przybliżenia, błąd względny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.6",
+          "title": "Logarytmy i ich własności",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.7",
+          "title": "Wartość bezwzględna, przedziały liczbowe",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Wyrażenia algebraiczne",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Wzory skróconego mnożenia",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Działania na wielomianach, rozkład na czynniki",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Proste wyrażenia wymierne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Równania i nierówności",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Równania i nierówności liniowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Układy równań liniowych",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Równania i nierówności kwadratowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Równania wielomianowe (rozkładane na czynniki)",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.5",
+          "title": "Równania wymierne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.6",
+          "title": "Zadania tekstowe prowadzące do równań",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Funkcje",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Pojęcie funkcji, dziedzina i zbiór wartości",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Odczytywanie własności funkcji z wykresu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Funkcja liniowa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.4",
+          "title": "Funkcja kwadratowa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.5",
+          "title": "Proporcjonalność odwrotna",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.6",
+          "title": "Funkcja wykładnicza",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.7",
+          "title": "Przekształcenia wykresów funkcji",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Ciągi",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Pojęcie ciągu i wzór ogólny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Ciąg arytmetyczny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Ciąg geometryczny",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "6",
+      "title": "Trygonometria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "6.1",
+          "title": "Funkcje trygonometryczne kąta ostrego",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.2",
+          "title": "Wartości funkcji dla kątów 30°, 45°, 60°",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.3",
+          "title": "Tożsamości trygonometryczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "7",
+      "title": "Planimetria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "7.1",
+          "title": "Własności figur płaskich",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.2",
+          "title": "Trójkąty: podobieństwo i przystawanie",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.3",
+          "title": "Twierdzenia Talesa i Pitagorasa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.4",
+          "title": "Okręgi, koła i kąty w okręgu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.5",
+          "title": "Pola i obwody figur",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "8",
+      "title": "Geometria analityczna na płaszczyźnie kartezjańskiej",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "8.1",
+          "title": "Równanie prostej",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "8.2",
+          "title": "Proste równoległe i prostopadłe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "8.3",
+          "title": "Odległość punktów i środek odcinka",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "9",
+      "title": "Stereometria",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "9.1",
+          "title": "Graniastosłupy",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.2",
+          "title": "Ostrosłupy",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.3",
+          "title": "Walec, stożek i kula",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.4",
+          "title": "Kąty w bryłach",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "10",
+      "title": "Kombinatoryka, rachunek prawdopodobieństwa i statystyka",
+      "verify": false,
+      "children": [
+        {
+          "cke_code": "10.1",
+          "title": "Reguła mnożenia i dodawania, wariacje",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "10.2",
+          "title": "Prawdopodobieństwo klasyczne",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "10.3",
+          "title": "Średnia, mediana, dominanta",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}

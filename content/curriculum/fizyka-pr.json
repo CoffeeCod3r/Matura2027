@@ -1,0 +1,256 @@
+{
+  "subject": "fizyka-pr",
+  "version": 1,
+  "source": "Rekonstrukcja wymagań egzaminacyjnych CKE (matura 2027, Formuła 2023) — do weryfikacji z informatorem",
+  "nodes": [
+    {
+      "cke_code": "1",
+      "title": "Wymagania przekrojowe i doświadczalne",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "1.1",
+          "title": "Wielkości fizyczne, jednostki i niepewność pomiaru",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.2",
+          "title": "Wektory i działania na wektorach",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.3",
+          "title": "Planowanie i analiza doświadczeń",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "1.4",
+          "title": "Analiza wykresów i obliczenia",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "2",
+      "title": "Mechanika — kinematyka",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "2.1",
+          "title": "Ruch jednostajny i jednostajnie zmienny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.2",
+          "title": "Rzuty",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "2.3",
+          "title": "Ruch po okręgu",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "3",
+      "title": "Mechanika — dynamika",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "3.1",
+          "title": "Zasady dynamiki Newtona",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.2",
+          "title": "Siły tarcia i sprężystości",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.3",
+          "title": "Pęd i zasada zachowania pędu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.4",
+          "title": "Praca, moc, energia i zasada zachowania energii",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "3.5",
+          "title": "Bryła sztywna i moment siły",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "4",
+      "title": "Grawitacja i elementy astronomii",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "4.1",
+          "title": "Prawo powszechnego ciążenia",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.2",
+          "title": "Ruch planet i prawa Keplera",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "4.3",
+          "title": "Satelity i prędkości kosmiczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "5",
+      "title": "Hydrostatyka i termodynamika",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "5.1",
+          "title": "Ciśnienie i prawo Pascala, prawo Archimedesa",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.2",
+          "title": "Gaz doskonały i przemiany gazowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.3",
+          "title": "Pierwsza i druga zasada termodynamiki",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "5.4",
+          "title": "Zmiany stanów skupienia i ciepło właściwe",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "6",
+      "title": "Elektryczność i magnetyzm",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "6.1",
+          "title": "Pole elektrostatyczne i prawo Coulomba",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.2",
+          "title": "Prąd stały i prawo Ohma, obwody",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.3",
+          "title": "Pole magnetyczne i siła Lorentza",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "6.4",
+          "title": "Indukcja elektromagnetyczna i prąd zmienny",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "7",
+      "title": "Ruch drgający i fale",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "7.1",
+          "title": "Ruch harmoniczny",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.2",
+          "title": "Fale mechaniczne i akustyka",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "7.3",
+          "title": "Fale elektromagnetyczne",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "8",
+      "title": "Optyka",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "8.1",
+          "title": "Odbicie i załamanie światła, soczewki i zwierciadła",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "8.2",
+          "title": "Interferencja, dyfrakcja i polaryzacja",
+          "verify": true,
+          "children": []
+        }
+      ]
+    },
+    {
+      "cke_code": "9",
+      "title": "Fizyka atomowa i jądrowa",
+      "verify": true,
+      "children": [
+        {
+          "cke_code": "9.1",
+          "title": "Efekt fotoelektryczny i model atomu",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.2",
+          "title": "Promieniotwórczość i reakcje jądrowe",
+          "verify": true,
+          "children": []
+        },
+        {
+          "cke_code": "9.3",
+          "title": "Elementy szczególnej teorii względności",
+          "verify": true,
+          "children": []
+        }
+      ]
+    }
+  ]
+}
