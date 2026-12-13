@@ -1,0 +1,105 @@
+[
+  {
+    "id": "pol-pp-egz-001",
+    "topic": "polski-pp/1.1",
+    "type": "closed_single",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Które stwierdzenie najtrafniej określa podmiot liryczny w przytoczonym fragmencie?",
+      "material": "Stoję na brzegu, a miasto za mną milknie.\nNie wołam nikogo — wiatr i tak niesie mój głos\nw stronę, gdzie nikt już nie czeka.\n\n*(fragment utworu napisanego na potrzeby ćwiczeń)*",
+      "options": [
+        { "id": "a", "text": "Jest zbiorowością mówiącą w imieniu miasta." },
+        { "id": "b", "text": "Jest osamotnioną jednostką, która mówi o sobie w pierwszej osobie." },
+        { "id": "c", "text": "Jest bezosobowym narratorem relacjonującym wydarzenia." },
+        { "id": "d", "text": "Jest adresatem utworu, do którego zwraca się inna postać." }
+      ]
+    },
+    "answer_key": { "correct": "b" },
+    "explanation": "Formy „stoję”, „nie wołam” wskazują na mówiącego w 1. osobie liczby pojedynczej; obrazy brzegu i ciszy podkreślają samotność."
+  },
+  {
+    "id": "pol-pp-egz-002",
+    "topic": "polski-pp/1.3",
+    "type": "true_false",
+    "difficulty": 2,
+    "max_points": 2,
+    "content": {
+      "prompt": "Oceń prawdziwość stwierdzeń dotyczących środków stylistycznych w poniższym zdaniu.",
+      "material": "„Cisza krzyczała w pustych korytarzach.”",
+      "statements": [
+        { "id": "1", "text": "W zdaniu występuje personifikacja." },
+        { "id": "2", "text": "W zdaniu występuje porównanie z użyciem słowa „jak”." }
+      ]
+    },
+    "answer_key": {
+      "verdicts": [
+        { "id": "1", "value": true },
+        { "id": "2", "value": false }
+      ]
+    },
+    "explanation": "Cisza „krzyczy” — przypisanie cechy istoty żywej zjawisku to personifikacja; nie ma spójnika porównawczego."
+  },
+  {
+    "id": "pol-pp-egz-003",
+    "topic": "polski-pp/4.1",
+    "type": "open_short",
+    "difficulty": 2,
+    "content": {
+      "prompt": "Podaj, jaką funkcję pełni w poniższym tekście pytanie retoryczne wyróżnione kursywą.",
+      "material": "Coraz więcej osób rezygnuje z papierowych książek. *Czy naprawdę wystarczy nam ekran, by czytać głęboko?* Badania pokazują, że uwaga na ekranie bywa bardziej rozproszona.",
+      "answerFormat": "text"
+    },
+    "answer_key": {
+      "accepted": ["pobudza do refleksji", "zachęca do refleksji", "wzmacnia tezę"],
+      "solution": "Pytanie retoryczne nie wymaga odpowiedzi — skłania odbiorcę do refleksji i przygotowuje do tezy o rozproszeniu uwagi."
+    },
+    "explanation": "Pytanie retoryczne zwraca uwagę odbiorcy i sugeruje tezę autora."
+  },
+  {
+    "id": "pol-pp-egz-004",
+    "topic": "polski-pp/5.1",
+    "type": "essay",
+    "difficulty": 3,
+    "max_points": 20,
+    "content": {
+      "prompt": "Napisz rozprawkę, w której rozstrzygniesz, czy wolność oznacza brak ograniczeń. Odwołaj się do wybranej lektury obowiązkowej oraz do innego tekstu kultury.",
+      "form": "rozprawka",
+      "minWords": 300
+    },
+    "answer_key": {
+      "criteria": [
+        {
+          "id": "temat",
+          "name": "Realizacja tematu i teza",
+          "maxPoints": 8,
+          "descriptors": [
+            { "points": 8, "description": "Jasna teza, rozstrzygnięty problem, trafne odwołania do lektury i innego tekstu." },
+            { "points": 4, "description": "Teza ogólnikowa lub tylko jedno odwołanie." },
+            { "points": 0, "description": "Brak tezy albo praca nie dotyczy tematu." }
+          ]
+        },
+        {
+          "id": "kompozycja",
+          "name": "Kompozycja i spójność",
+          "maxPoints": 6,
+          "descriptors": [
+            { "points": 6, "description": "Wstęp, rozwinięcie i zakończenie; logiczny układ argumentów." },
+            { "points": 3, "description": "Kompozycja z usterkami." },
+            { "points": 0, "description": "Brak uporządkowania." }
+          ]
+        },
+        {
+          "id": "jezyk",
+          "name": "Język, styl i poprawność",
+          "maxPoints": 6,
+          "descriptors": [
+            { "points": 6, "description": "Język poprawny, styl odpowiedni do formy." },
+            { "points": 3, "description": "Nieliczne błędy." },
+            { "points": 0, "description": "Liczne błędy utrudniające zrozumienie." }
+          ]
+        }
+      ]
+    },
+    "explanation": "Praca poniżej 300 słów nie spełnia wymogu długości — w wypowiedzi pisemnej na maturze przekłada się to na niższą ocenę."
+  }
+]

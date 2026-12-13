@@ -1,0 +1,259 @@
+[
+  {
+    "id": "polski-pp-2025-maj-arkusz2-z15",
+    "topic": "polski-pp/5.1",
+    "type": "essay",
+    "content": {
+      "prompt": "Wybierz jeden z poniższych tematów i napisz wypracowanie.\n\n• W wypracowaniu rozważ problem podany w temacie. Przedstaw również swoje zdanie i je uzasadnij.\n\n• W rozważaniach przedstaw argumenty, odwołując się do utworów literackich oraz do wybranych kontekstów (np. historycznoliterackiego, literackiego, biograficznego, kulturowego, mitologicznego, biblijnego, religijnego, historycznego, filozoficznego, egzystencjalnego, politycznego, społecznego).\n\n• Jednym z utworów literackich musi być lektura obowiązkowa, wybrana spośród lektur wymienionych na stronach 3 i 4 tego arkusza egzaminacyjnego.\n\n• Twoja praca powinna liczyć co najmniej 300 wyrazów.\n\nTemat 1. Źródło nadziei w czasach trudnych dla człowieka.\n\nW pracy odwołaj się do:\n\n• lektury obowiązkowej – wybranej spośród lektur wymienionych na stronach 3 i 4 tego arkusza egzaminacyjnego\n\n• innego utworu literackiego – może to być również utwór poetycki\n\n• wybranych kontekstów.\n\nTemat 2. Jak błędna ocena sytuacji wpływa na życie człowieka?\n\nW pracy odwołaj się do:\n\n• lektury obowiązkowej – wybranej spośród lektur wymienionych na stronach 3 i 4 tego arkusza egzaminacyjnego\n\n• innego utworu literackiego – może to być również utwór poetycki\n\n• wybranych kontekstów.",
+      "form": "wypracowanie",
+      "minWords": 300
+    },
+    "answer_key": {
+      "criteria": [
+        {
+          "id": "formalne",
+          "name": "1. Spełnienie formalnych warunków polecenia",
+          "maxPoints": 1,
+          "descriptors": [
+            {
+              "points": 1,
+              "description": "Brak błędu kardynalnego; odwołanie do lektury obowiązkowej z listy; wypracowanie przynajmniej częściowo dotyczy problemu z polecenia i jest przynajmniej częściowo argumentacyjne."
+            },
+            {
+              "points": 0,
+              "description": "Któryś z warunków niespełniony albo praca w formie planu/punktów. Wtedy w pozostałych kryteriach 0 pkt."
+            }
+          ]
+        },
+        {
+          "id": "klik",
+          "name": "2. Kompetencje literackie i kulturowe (KLiK)",
+          "maxPoints": 16,
+          "descriptors": [
+            {
+              "points": 16,
+              "description": "Dwa utwory wykorzystane w pełni funkcjonalnie; bogata (w grupach niższych: trafna) argumentacja, funkcjonalnie dwa konteksty, erudycja (w grupach niższych: fragmenty erudycyjne)."
+            },
+            {
+              "points": 15,
+              "description": "Dwa utwory wykorzystane w pełni funkcjonalnie; zadowalająca argumentacja, co najmniej jeden kontekst funkcjonalnie."
+            },
+            {
+              "points": 14,
+              "description": "Dwa utwory wykorzystane w pełni funkcjonalnie; zadowalająca/powierzchowna argumentacja, konteksty wykorzystane częściowo funkcjonalnie."
+            },
+            {
+              "points": 13,
+              "description": "Dwa utwory wykorzystane w pełni funkcjonalnie; powierzchowna argumentacja, brak funkcjonalnie wykorzystanych kontekstów."
+            },
+            {
+              "points": 12,
+              "description": "Jeden utwór w pełni funkcjonalnie, drugi częściowo funkcjonalnie; bogata (w grupach niższych: trafna) argumentacja, funkcjonalnie dwa konteksty, erudycja (w grupach niższych: fragmenty erudycyjne)."
+            },
+            {
+              "points": 11,
+              "description": "Jeden utwór w pełni funkcjonalnie, drugi częściowo funkcjonalnie; zadowalająca argumentacja, co najmniej jeden kontekst funkcjonalnie."
+            },
+            {
+              "points": 10,
+              "description": "Jeden utwór w pełni funkcjonalnie, drugi częściowo funkcjonalnie; zadowalająca/powierzchowna argumentacja, konteksty wykorzystane częściowo funkcjonalnie."
+            },
+            {
+              "points": 9,
+              "description": "Jeden utwór w pełni funkcjonalnie, drugi częściowo funkcjonalnie; powierzchowna argumentacja, brak funkcjonalnie wykorzystanych kontekstów."
+            },
+            {
+              "points": 8,
+              "description": "Dwa utwory częściowo funkcjonalnie ALBO jeden w pełni, a drugi niefunkcjonalnie; bogata (w grupach niższych: trafna) argumentacja, funkcjonalnie dwa konteksty, erudycja (w grupach niższych: fragmenty erudycyjne)."
+            },
+            {
+              "points": 7,
+              "description": "Dwa utwory częściowo funkcjonalnie ALBO jeden w pełni, a drugi niefunkcjonalnie; zadowalająca argumentacja, co najmniej jeden kontekst funkcjonalnie."
+            },
+            {
+              "points": 6,
+              "description": "Dwa utwory częściowo funkcjonalnie ALBO jeden w pełni, a drugi niefunkcjonalnie; zadowalająca/powierzchowna argumentacja, konteksty wykorzystane częściowo funkcjonalnie."
+            },
+            {
+              "points": 5,
+              "description": "Dwa utwory częściowo funkcjonalnie ALBO jeden w pełni, a drugi niefunkcjonalnie; powierzchowna argumentacja, brak funkcjonalnie wykorzystanych kontekstów."
+            },
+            {
+              "points": 4,
+              "description": "Tylko jeden utwór wykorzystany częściowo funkcjonalnie; bogata (w grupach niższych: trafna) argumentacja, funkcjonalnie dwa konteksty, erudycja (w grupach niższych: fragmenty erudycyjne)."
+            },
+            {
+              "points": 3,
+              "description": "Tylko jeden utwór wykorzystany częściowo funkcjonalnie; zadowalająca argumentacja, co najmniej jeden kontekst funkcjonalnie."
+            },
+            {
+              "points": 2,
+              "description": "Tylko jeden utwór wykorzystany częściowo funkcjonalnie; zadowalająca/powierzchowna argumentacja, konteksty wykorzystane częściowo funkcjonalnie."
+            },
+            {
+              "points": 1,
+              "description": "Tylko jeden utwór wykorzystany częściowo funkcjonalnie; powierzchowna argumentacja, brak funkcjonalnie wykorzystanych kontekstów."
+            },
+            {
+              "points": 0,
+              "description": "Żaden utwór nie został wykorzystany nawet częściowo funkcjonalnie. Za każdy błąd rzeczowy odejmuje się 1 pkt (bez punktów ujemnych); przy 0 pkt w tym kryterium pozostałe też 0."
+            }
+          ]
+        },
+        {
+          "id": "struktura",
+          "name": "3a. Struktura wypowiedzi",
+          "maxPoints": 3,
+          "descriptors": [
+            {
+              "points": 3,
+              "description": "Elementy treściowe zorganizowane problemowo; podział poprawny w skali ogólnej (wstęp, rozwinięcie, zakończenie) i w akapitach (dopuszczalna 1 usterka)."
+            },
+            {
+              "points": 2,
+              "description": "Zorganizowanie problemowe, ale usterki w podziale ogólnym ALBO w akapitach; albo próba organizacji problemowej z poprawnym podziałem."
+            },
+            {
+              "points": 1,
+              "description": "Elementy zorganizowane częściowo problemowo, częściowo formalnie; usterki w podziale; albo usterki w podziale ogólnym ORAZ w akapitach."
+            },
+            {
+              "points": 0,
+              "description": "Organizacja wyłącznie formalna (np. kolejno omawiane teksty) albo zbiór niezależnych elementów."
+            }
+          ]
+        },
+        {
+          "id": "spojnosc",
+          "name": "3b. Spójność wypowiedzi",
+          "maxPoints": 3,
+          "descriptors": [
+            {
+              "points": 3,
+              "description": "Całość spójna lub najwyżej 2 zaburzenia spójności."
+            },
+            {
+              "points": 2,
+              "description": "3–5 zaburzeń spójności (logiki, uporządkowania)."
+            },
+            {
+              "points": 1,
+              "description": "6–8 zaburzeń spójności LUB wstęp niespójny z częścią zasadniczą ALBO z zakończeniem (albo zakończenie z wstępem ALBO rozwinięciem)."
+            },
+            {
+              "points": 0,
+              "description": "9 lub więcej zaburzeń spójności LUB wstęp niespójny z rozwinięciem ORAZ zakończeniem."
+            }
+          ]
+        },
+        {
+          "id": "styl",
+          "name": "3c. Styl wypowiedzi",
+          "maxPoints": 1,
+          "descriptors": [
+            {
+              "points": 1,
+              "description": "Styl w całości lub w przeważającej części stosowny (adekwatny do odmiany pisanej i sytuacji komunikacyjnej)."
+            },
+            {
+              "points": 0,
+              "description": "Styl niestosowny."
+            }
+          ]
+        },
+        {
+          "id": "srodki",
+          "name": "4a. Zakres i poprawność środków językowych",
+          "maxPoints": 7,
+          "descriptors": [
+            {
+              "points": 7,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): nie więcej niż 5 błędów językowych."
+            },
+            {
+              "points": 6,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 6–8 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): nie więcej niż 5 błędów językowych."
+            },
+            {
+              "points": 5,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 9–11 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): 6–8 błędów językowych; wąski zakres środków (proste, ograniczone, utrudniające realizację tematu): nie więcej niż 5 błędów językowych."
+            },
+            {
+              "points": 4,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 12–14 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): 9–11 błędów językowych; wąski zakres środków (proste, ograniczone, utrudniające realizację tematu): 6–8 błędów językowych."
+            },
+            {
+              "points": 3,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 15–17 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): 12–14 błędów językowych; wąski zakres środków (proste, ograniczone, utrudniające realizację tematu): 9–11 błędów językowych."
+            },
+            {
+              "points": 2,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 18–21 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): 15–17 błędów językowych; wąski zakres środków (proste, ograniczone, utrudniające realizację tematu): 12–14 błędów językowych."
+            },
+            {
+              "points": 1,
+              "description": "szeroki zakres środków (zróżnicowana składnia i leksyka): 22–25 błędów językowych; zadowalający zakres środków (składnia i leksyka stosowne do tematu): 18–21 błędów językowych; wąski zakres środków (proste, ograniczone, utrudniające realizację tematu): 15–17 błędów językowych."
+            },
+            {
+              "points": 0,
+              "description": "Szeroki zakres: 26 lub więcej błędów; zadowalający: 22 lub więcej; wąski: 18 lub więcej błędów językowych."
+            }
+          ]
+        },
+        {
+          "id": "ortografia",
+          "name": "4b. Poprawność ortograficzna",
+          "maxPoints": 2,
+          "descriptors": [
+            {
+              "points": 2,
+              "description": "Bezbłędnie albo nie więcej niż 1 błąd ortograficzny (dysleksja: do 4)."
+            },
+            {
+              "points": 1,
+              "description": "2–4 błędy ortograficzne (dysleksja: 5–8)."
+            },
+            {
+              "points": 0,
+              "description": "5 lub więcej błędów ortograficznych (dysleksja: 9+)."
+            }
+          ]
+        },
+        {
+          "id": "interpunkcja",
+          "name": "4c. Poprawność interpunkcyjna",
+          "maxPoints": 2,
+          "descriptors": [
+            {
+              "points": 2,
+              "description": "Bezbłędnie albo nie więcej niż 8 błędów interpunkcyjnych (dysleksja: do 15)."
+            },
+            {
+              "points": 1,
+              "description": "9–16 błędów interpunkcyjnych (dysleksja: 16–30)."
+            },
+            {
+              "points": 0,
+              "description": "17 lub więcej błędów interpunkcyjnych (dysleksja: 31+)."
+            }
+          ]
+        }
+      ],
+      "modelAnswer": "Pełne tabele kryteriów i uszczegółowienia dla poszczególnych tematów: zasady oceniania, str. 7. Błąd rzeczowy: −1 pkt od KLiK; błąd kardynalny → 0 pkt we wszystkich kryteriach."
+    },
+    "max_points": 35,
+    "source": "cke",
+    "source_ref": "polski-pp/2025-maj-arkusz2#zadanie-15",
+    "published": true,
+    "needs_review": false,
+    "review_notes": [
+      "długa treść polecenia — może zawierać tekst źródłowy; rozdziel polecenie i materiał",
+      "kryteria wypracowania wg standardowej tabeli CKE (skrócone opisy) — sprawdź z zasadami",
+      "dział 5.1 dobrany po słowach kluczowych — sprawdź"
+    ],
+    "source_page": 5,
+    "part": null,
+    "rules_page": 7,
+    "locked": true
+  }
+]

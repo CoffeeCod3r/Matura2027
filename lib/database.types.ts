@@ -143,14 +143,14 @@ isOneToOne: false
                   ]
                 },"exam_sheets": {
                   Row: {
-                    "aids": (string)[],"created_at": string,"duration_min": number,"formula_sheet": string | null,"id": string,"instructions": string | null,"published": boolean,"session": string | null,"slug": string | null,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"subject_id": string,"title": string,"year": number | null
+                    "aids": (string)[],"audio_file": string | null,"created_at": string,"data_files": (string)[],"duration_min": number,"formula_sheet": string | null,"id": string,"instructions": string | null,"published": boolean,"rules_pdf": string | null,"session": string | null,"sheet_pdf": string | null,"slug": string | null,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"subject_id": string,"title": string,"year": number | null
                   }
                   ComputedFields: never
                   Insert: {
-                    "aids"?: (string)[],"created_at"?: string,"duration_min": number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"session"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id": string,"title": string,"year"?: number | null
+                    "aids"?: (string)[],"audio_file"?: string | null,"created_at"?: string,"data_files"?: (string)[],"duration_min": number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"rules_pdf"?: string | null,"session"?: string | null,"sheet_pdf"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id": string,"title": string,"year"?: number | null
                   }
                   Update: {
-                    "aids"?: (string)[],"created_at"?: string,"duration_min"?: number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"session"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id"?: string,"title"?: string,"year"?: number | null
+                    "aids"?: (string)[],"audio_file"?: string | null,"created_at"?: string,"data_files"?: (string)[],"duration_min"?: number,"formula_sheet"?: string | null,"id"?: string,"instructions"?: string | null,"published"?: boolean,"rules_pdf"?: string | null,"session"?: string | null,"sheet_pdf"?: string | null,"slug"?: string | null,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"subject_id"?: string,"title"?: string,"year"?: number | null
                   }
                   Relationships: [
                     {
@@ -229,17 +229,23 @@ isOneToOne: false
                   ]
                 },"tasks": {
                   Row: {
-                    "answer_key": NonNullable<Json>,"content": NonNullable<Json>,"created_at": string,"difficulty": number | null,"explanation": string | null,"external_id": string | null,"id": string,"max_points": number,"published": boolean,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"topic_id": string,"type": Database["public"]['Enums']["task_type"],"updated_at": string
+                    "answer_key": NonNullable<Json>,"content": NonNullable<Json>,"created_at": string,"difficulty": number | null,"explanation": string | null,"external_id": string | null,"id": string,"locked": boolean,"max_points": number,"needs_review": boolean,"published": boolean,"review_notes": (string)[],"rules_page": number | null,"source": Database["public"]['Enums']["task_source"],"source_page": number | null,"source_ref": string | null,"source_sheet_id": string | null,"topic_id": string,"type": Database["public"]['Enums']["task_type"],"updated_at": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "answer_key": NonNullable<Json>,"content": NonNullable<Json>,"created_at"?: string,"difficulty"?: number | null,"explanation"?: string | null,"external_id"?: string | null,"id"?: string,"max_points"?: number,"published"?: boolean,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id": string,"type": Database["public"]['Enums']["task_type"],"updated_at"?: string
+                    "answer_key": NonNullable<Json>,"content": NonNullable<Json>,"created_at"?: string,"difficulty"?: number | null,"explanation"?: string | null,"external_id"?: string | null,"id"?: string,"locked"?: boolean,"max_points"?: number,"needs_review"?: boolean,"published"?: boolean,"review_notes"?: (string)[],"rules_page"?: number | null,"source"?: Database["public"]['Enums']["task_source"],"source_page"?: number | null,"source_ref"?: string | null,"source_sheet_id"?: string | null,"topic_id": string,"type": Database["public"]['Enums']["task_type"],"updated_at"?: string
                   }
                   Update: {
-                    "answer_key"?: NonNullable<Json>,"content"?: NonNullable<Json>,"created_at"?: string,"difficulty"?: number | null,"explanation"?: string | null,"external_id"?: string | null,"id"?: string,"max_points"?: number,"published"?: boolean,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id"?: string,"type"?: Database["public"]['Enums']["task_type"],"updated_at"?: string
+                    "answer_key"?: NonNullable<Json>,"content"?: NonNullable<Json>,"created_at"?: string,"difficulty"?: number | null,"explanation"?: string | null,"external_id"?: string | null,"id"?: string,"locked"?: boolean,"max_points"?: number,"needs_review"?: boolean,"published"?: boolean,"review_notes"?: (string)[],"rules_page"?: number | null,"source"?: Database["public"]['Enums']["task_source"],"source_page"?: number | null,"source_ref"?: string | null,"source_sheet_id"?: string | null,"topic_id"?: string,"type"?: Database["public"]['Enums']["task_type"],"updated_at"?: string
                   }
                   Relationships: [
                     {
+      foreignKeyName: "tasks_source_sheet_id_fkey"
+      columns: ["source_sheet_id"]
+isOneToOne: false
+      referencedRelation: "exam_sheets"
+      referencedColumns: ["id"]
+    },{
       foreignKeyName: "tasks_topic_id_fkey"
       columns: ["topic_id"]
 isOneToOne: false

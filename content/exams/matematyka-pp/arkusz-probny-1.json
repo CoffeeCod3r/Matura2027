@@ -1,0 +1,23 @@
+{
+  "id": "mat-pp-probny-1",
+  "title": "Arkusz próbny 1 — matematyka PP (funkcja liniowa)",
+  "year": 2026,
+  "session": "próbna",
+  "source": "own",
+  "aids": ["karta-wzorow", "kalkulator-prosty", "przybory-geometryczne"],
+  "formula_sheet": "matematyka-pp/karta-wzorow.svg",
+  "instructions": "To arkusz własny (nie CKE) złożony z zadań z działu *Funkcja liniowa* — służy do ćwiczenia zasad egzaminu.",
+  "tasks": [
+    "mat-pp-fliniowa-001",
+    "mat-pp-fliniowa-002",
+    "mat-pp-fliniowa-003",
+    "mat-pp-fliniowa-004",
+    "mat-pp-fliniowa-005",
+    "mat-pp-fliniowa-006",
+    "mat-pp-typy-001",
+    "mat-pp-typy-002",
+    "mat-pp-typy-003",
+    "mat-pp-typy-004",
+    "mat-pp-typy-005"
+  ]
+}

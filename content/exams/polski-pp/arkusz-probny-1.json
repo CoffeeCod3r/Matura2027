@@ -1,0 +1,15 @@
+{
+  "id": "pol-pp-probny-1",
+  "title": "Arkusz próbny 1 — język polski PP (trzy części)",
+  "year": 2026,
+  "session": "próbna",
+  "source": "own",
+  "aids": ["slowniki"],
+  "instructions": "Arkusz własny (nie CKE): trzy części rozwiązywane w jednym 240-minutowym bloku. W części 3 wypracowanie powinno mieć co najmniej **300 słów** — licznik słów pod polem tekstowym ostrzeże Cię, gdy będzie ich mniej.",
+  "tasks": [
+    { "task": "pol-pp-egz-001", "part": "Część 1 — tekst literacki" },
+    { "task": "pol-pp-egz-002", "part": "Część 1 — tekst literacki" },
+    { "task": "pol-pp-egz-003", "part": "Część 2 — tekst nieliteracki" },
+    { "task": "pol-pp-egz-004", "part": "Część 3 — wypracowanie" }
+  ]
+}

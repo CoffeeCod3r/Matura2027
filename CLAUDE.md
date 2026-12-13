@@ -185,6 +185,16 @@ Zmienne środowiskowe: skopiuj `.env.example` do `.env.local`.
 - `/mapa` przekierowuje na `/mapa-wymagan`. „Sprawdź się” / „Test” (server action `startTopicTest`) losuje 5 zadań z działu i poddziałów i zakłada `attempts` (`task_ids`); rozwiązywanie: `/testy/[attemptId]`, wynik i samoocena: `/testy/[attemptId]/wynik`.
 - KaTeX: `katex` jest przypięty (overrides) do jednej wersji, bo CSS i HTML z rehype-katex muszą pochodzić z tej samej — rozjazd psuje układ wzorów (np. ≠).
 
+## Arkusze CKE → zadania (`sheet:convert`)
+
+- Pliki wrzucasz do `content/sheets/<przedmiot>/<rok>-<sesja>/` (np. `polski-pp/2025-maj`): `arkusz.pdf`, `zasady.pdf`, opcjonalnie `nagranie.mp3`, pliki danych (txt/csv/zip/sql…) i `sheet.json` (`title`, `duration_min`, `aids`, `instructions`).
+- `npm run sheet:convert -- content/sheets/<przedmiot>/<rok>-<sesja> [--dry-run] [--no-figures]` (wymaga lokalnego Supabase i `db:import` — działy muszą być w bazie). Kod: `lib/sheets` (pdfjs-dist + @napi-rs/canvas): `pdf.ts` (tekst z pozycjami, rysunki rastrowe, wycinki PNG), `lines.ts`, `segment.ts` (podział po „Zadanie N.”, punkty, części, materiał wspólny), `classify.ts` (typ zadania), `rules.ts` (klucz z zasad), `build.ts` (wpis zgodny z Zod), `convert.ts`, `store.ts` (zapis).
+- Wynik: `tasks.json` w folderze arkusza + zapis do bazy: `exam_sheets` (nieopublikowany), `tasks` (`published=false` gdy `needs_review`), `exam_sheet_tasks`; rysunki → bucket `task-assets` (`<przedmiot>/sheets/<slug>/zNN-K.png`), PDF-y/nagranie/dane → prywatny bucket `sheet-pdfs`.
+- Polski PP ma dwa arkusze CKE, więc każdy dostaje własny folder: `<rok>-maj-arkusz1` (testy) i `<rok>-maj-arkusz2` (wypracowanie). Konwerter rozumie format CKE: numery z marginesu przy nagłówkach, podzadania „7.1”, tekst źródłowy części („Część 1…”) dołączany jako `content.material`, schematy poziomowe „2 pkt – … / 1 pkt – …” zamieniane na kryteria narastające (suma = maksimum), klucz po słowie „Rozwiązanie”. Wypracowanie dostaje kryteria zastępcze do przepisania.
+- Każda niepewność (dział, brak klucza, nierozpoznany typ, rysunek, suma punktów) = `needs_review: true` + `review_notes`. To heurystyki, nie OCR: skany bez warstwy tekstowej nie zadziałają.
+- **`/admin/review`**: kolejka zadań z `needs_review`; widok zadania ma PDF (arkusz/zasady, na właściwej stronie) obok formularza (typ, punkty, dział, JSON treści i klucza, publikacja). Zapis waliduje Zod, zdejmuje flagę i ustawia `tasks.locked` — ponowna konwersja nie nadpisuje zatwierdzonych zadań. Dostęp: zalogowany; `ADMIN_EMAILS` zawęża listę, a bez niej panel działa tylko poza produkcją.
+- Po przeglądzie opublikuj arkusz (`exam_sheets.published = true`), by pojawił się w `/egzaminy`.
+
 ## Zasada pracy
 
 **Po każdej zmianie uruchom lint i testy:** `npm run lint && npm test`. Przed zakończeniem większej zmiany uruchom też `npm run build`.

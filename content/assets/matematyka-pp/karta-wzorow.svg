@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" width="600" height="640" role="img" aria-label="Robocza karta wzorów z matematyki">
+  <rect width="600" height="640" fill="#fff"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#111">
+    <text x="24" y="34" font-size="20" font-weight="bold">Karta wzorów — wersja robocza (matematyka PP)</text>
+    <text x="24" y="56" font-size="12" fill="#b91c1c">To nie jest oficjalna karta CKE. Podmień ją plikiem PDF ze strony CKE (content/assets/matematyka-pp/).</text>
+    <g font-size="15">
+      <text x="24" y="92" font-weight="bold">Wzory skróconego mnożenia</text>
+      <text x="24" y="114">(a + b)² = a² + 2ab + b²     (a − b)² = a² − 2ab + b²     a² − b² = (a − b)(a + b)</text>
+      <text x="24" y="152" font-weight="bold">Funkcja kwadratowa  f(x) = ax² + bx + c</text>
+      <text x="24" y="174">Δ = b² − 4ac     x₁ = (−b − √Δ) / 2a     x₂ = (−b + √Δ) / 2a     x₀ = −b / 2a</text>
+      <text x="24" y="196">p = −b / 2a     q = −Δ / 4a     postać kanoniczna: f(x) = a(x − p)² + q</text>
+      <text x="24" y="234" font-weight="bold">Funkcja liniowa  y = ax + b</text>
+      <text x="24" y="256">a = (y₂ − y₁) / (x₂ − x₁)     prosta przez punkt (x₀, y₀): y − y₀ = a(x − x₀)</text>
+      <text x="24" y="294" font-weight="bold">Ciągi</text>
+      <text x="24" y="316">arytmetyczny: aₙ = a₁ + (n − 1)r     Sₙ = (a₁ + aₙ)·n / 2</text>
+      <text x="24" y="338">geometryczny: aₙ = a₁·qⁿ⁻¹     Sₙ = a₁(1 − qⁿ) / (1 − q),  q ≠ 1</text>
+      <text x="24" y="376" font-weight="bold">Trygonometria</text>
+      <text x="24" y="398">sin²α + cos²α = 1     tg α = sin α / cos α</text>
+      <text x="24" y="420">w trójkącie: a / sin α = b / sin β = c / sin γ = 2R     c² = a² + b² − 2ab·cos γ</text>
+      <text x="24" y="458" font-weight="bold">Planimetria</text>
+      <text x="24" y="480">Pole trójkąta: P = ½·a·h = ½·ab·sin γ     Pole koła: πr²     Obwód koła: 2πr</text>
+      <text x="24" y="502">Odległość punktów: |AB| = √[(x₂ − x₁)² + (y₂ − y₁)²]     środek odcinka: ((x₁+x₂)/2, (y₁+y₂)/2)</text>
+      <text x="24" y="540" font-weight="bold">Stereometria</text>
+      <text x="24" y="562">Graniastosłup: V = P_p · H     Ostrosłup: V = ⅓ · P_p · H</text>
+      <text x="24" y="584">Walec: V = πr²H     Stożek: V = ⅓πr²H     Kula: V = ⁴⁄₃πr³,  P = 4πr²</text>
+      <text x="24" y="620" font-weight="bold">Kombinatoryka i prawdopodobieństwo:  C(n,k) = n! / (k!(n − k)!)     P(A) = |A| / |Ω|</text>
+    </g>
+  </g>
+</svg>
