@@ -6,6 +6,7 @@ import {
   LayoutDashboard,
   ListChecks,
   Map,
+  NotebookPen,
   Timer,
   type LucideIcon,
 } from "lucide-react";
@@ -65,8 +66,15 @@ export const NAV_ITEMS: readonly NavItem[] = [
     href: "/fiszki",
     label: "Fiszki",
     shortLabel: "Fiszki",
-    description: "Powtórki rozłożone w czasie (spaced repetition).",
+    description: "Fiszki z algorytmem FSRS: zaległe powtórki i do 20 nowych dziennie.",
     icon: Layers,
+  },
+  {
+    href: "/bledy",
+    label: "Zeszyt błędów",
+    shortLabel: "Błędy",
+    description: "Źle rozwiązane zadania wracają po 1, 3 i 7 dniach.",
+    icon: NotebookPen,
   },
   {
     href: "/statystyki",

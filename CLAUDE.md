@@ -195,6 +195,15 @@ Zmienne środowiskowe: skopiuj `.env.example` do `.env.local`.
 - **`/admin/review`**: kolejka zadań z `needs_review`; widok zadania ma PDF (arkusz/zasady, na właściwej stronie) obok formularza (typ, punkty, dział, JSON treści i klucza, publikacja). Zapis waliduje Zod, zdejmuje flagę i ustawia `tasks.locked` — ponowna konwersja nie nadpisuje zatwierdzonych zadań. Dostęp: zalogowany; `ADMIN_EMAILS` zawęża listę, a bez niej panel działa tylko poza produkcją.
 - Po przeglądzie opublikuj arkusz (`exam_sheets.published = true`), by pojawił się w `/egzaminy`.
 
+## Fiszki (FSRS) i zeszyt błędów
+
+- **Fiszki (`/fiszki`)**: algorytm FSRS przez `ts-fsrs` (`lib/flashcards/fsrs.ts`, bez fuzzu — deterministycznie). Talia = dział (z poddziałami), widok per przedmiot z licznikami (`deck_stats`). Typy (`cards.kind` + `cards.data`, schematy w `lib/flashcards/schemas.ts`): `basic`, `formula` (KaTeX), `vocab` (słówko + tłumaczenie + przykład), `reading` (tytuł → autor, epoka, problematyka, motywy). `front`/`back` to zawsze Markdown renderowany przez `Md`.
+- **Stan użytkownika**: `card_states` (stan FSRS per użytkownik+fiszka, RLS), historia w `card_reviews` (rating 1–4, `state_before`, stability, difficulty). Ocena = server action `reviewCardAction` (`lib/flashcards/actions.ts`).
+- **Kolejka dnia** (RPC `card_queue`): najpierw zaległe wg terminu, potem nowe do limitu 20/dzień (`new_cards_left_today`, doba wg Europe/Warsaw). Sesja `/fiszki/nauka?dzial=<id>|przedmiot=<id>`: spacja odsłania, klawisze 1–4 oceniają (Again/Hard/Good/Easy), gesty po odsłonięciu: lewo = Znowu, dół = Trudne, prawo = Dobrze, góra = Łatwe. Fiszki z terminem < 20 min wracają w tej samej sesji.
+- **Własne fiszki**: `/fiszki/dodaj` (formularz), `/fiszki/import` (CSV/JSON, `lib/flashcards/import.ts`; kolumny `id, topic (przedmiot/kod), kind, front, back, example, part_of_speech, note, author, epoch, problems, motifs`; listy po `;` lub `|`; wiersz z `id` aktualizuje zamiast dublować; max 1000 wierszy). Przycisk „Zrób fiszki z tej lekcji” (AI) jest na razie nieaktywny — Prompt 7.
+- **Zeszyt błędów (`/bledy`)**: `mistakes` ma `step`, `streak`, `due_at`. Drabina {1, 3, 7} dni: błąd wraca po 1 dniu; kolejny błąd w terminie przesuwa na 3, potem 7 dni; poprawna odpowiedź w terminie zwiększa serię i przesuwa krok; **2 poprawne z rzędu zamykają wpis**; poprawna przed terminem nic nie zmienia; błąd zeruje serię. Logika w SQL (`record_mistake`/`resolve_mistake`), lustro w `lib/mistakes/schedule.ts` (testy). „Powtórz” (`startMistakesReview`) zakłada próbę `topic_test` z zadań po terminie, per przedmiot.
+- **Dashboard**: „Do powtórki dziś” = zaległe + nowe fiszki + błędy z terminem (RPC `review_summary`).
+
 ## Zasada pracy
 
 **Po każdej zmianie uruchom lint i testy:** `npm run lint && npm test`. Przed zakończeniem większej zmiany uruchom też `npm run build`.

@@ -12,8 +12,8 @@ describe("isActivePath", () => {
     expect(isActivePath("/lekcjex", "/lekcje")).toBe(false);
   });
 
-  it("ma 8 pozycji menu o unikalnych ścieżkach", () => {
-    expect(NAV_ITEMS).toHaveLength(8);
-    expect(new Set(NAV_ITEMS.map((i) => i.href)).size).toBe(8);
+  it("ma 9 pozycji menu o unikalnych ścieżkach", () => {
+    expect(NAV_ITEMS).toHaveLength(9);
+    expect(new Set(NAV_ITEMS.map((i) => i.href)).size).toBe(9);
   });
 });

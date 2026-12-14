@@ -71,14 +71,14 @@ isOneToOne: false
                   ]
                 },"card_reviews": {
                   Row: {
-                    "card_id": string,"due_at": string,"ease_factor": number,"id": string,"interval_days": number,"rating": number,"repetitions": number,"reviewed_at": string,"user_id": string
+                    "card_id": string,"difficulty": number | null,"due_at": string,"ease_factor": number,"id": string,"interval_days": number,"rating": number,"repetitions": number,"reviewed_at": string,"stability": number | null,"state_before": number,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "card_id": string,"due_at": string,"ease_factor"?: number,"id"?: string,"interval_days": number,"rating": number,"repetitions"?: number,"reviewed_at"?: string,"user_id"?: string
+                    "card_id": string,"difficulty"?: number | null,"due_at": string,"ease_factor"?: number,"id"?: string,"interval_days": number,"rating": number,"repetitions"?: number,"reviewed_at"?: string,"stability"?: number | null,"state_before"?: number,"user_id"?: string
                   }
                   Update: {
-                    "card_id"?: string,"due_at"?: string,"ease_factor"?: number,"id"?: string,"interval_days"?: number,"rating"?: number,"repetitions"?: number,"reviewed_at"?: string,"user_id"?: string
+                    "card_id"?: string,"difficulty"?: number | null,"due_at"?: string,"ease_factor"?: number,"id"?: string,"interval_days"?: number,"rating"?: number,"repetitions"?: number,"reviewed_at"?: string,"stability"?: number | null,"state_before"?: number,"user_id"?: string
                   }
                   Relationships: [
                     {
@@ -89,16 +89,36 @@ isOneToOne: false
       referencedColumns: ["id"]
     }
                   ]
-                },"cards": {
+                },"card_states": {
                   Row: {
-                    "back": string,"created_at": string,"front": string,"id": string,"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"topic_id": string,"user_id": string | null
+                    "card_id": string,"difficulty": number,"due": string,"elapsed_days": number,"lapses": number,"last_review": string | null,"learning_steps": number,"reps": number,"scheduled_days": number,"stability": number,"state": number,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "back": string,"created_at"?: string,"front": string,"id"?: string,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id": string,"user_id"?: string | null
+                    "card_id": string,"difficulty"?: number,"due": string,"elapsed_days"?: number,"lapses"?: number,"last_review"?: string | null,"learning_steps"?: number,"reps"?: number,"scheduled_days"?: number,"stability"?: number,"state": number,"user_id"?: string
                   }
                   Update: {
-                    "back"?: string,"created_at"?: string,"front"?: string,"id"?: string,"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id"?: string,"user_id"?: string | null
+                    "card_id"?: string,"difficulty"?: number,"due"?: string,"elapsed_days"?: number,"lapses"?: number,"last_review"?: string | null,"learning_steps"?: number,"reps"?: number,"scheduled_days"?: number,"stability"?: number,"state"?: number,"user_id"?: string
+                  }
+                  Relationships: [
+                    {
+      foreignKeyName: "card_states_card_id_fkey"
+      columns: ["card_id"]
+isOneToOne: false
+      referencedRelation: "cards"
+      referencedColumns: ["id"]
+    }
+                  ]
+                },"cards": {
+                  Row: {
+                    "back": string,"created_at": string,"data": NonNullable<Json>,"external_id": string | null,"front": string,"id": string,"kind": Database["public"]['Enums']["card_kind"],"source": Database["public"]['Enums']["task_source"],"source_ref": string | null,"topic_id": string,"user_id": string | null
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "back": string,"created_at"?: string,"data"?: NonNullable<Json>,"external_id"?: string | null,"front": string,"id"?: string,"kind"?: Database["public"]['Enums']["card_kind"],"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id": string,"user_id"?: string | null
+                  }
+                  Update: {
+                    "back"?: string,"created_at"?: string,"data"?: NonNullable<Json>,"external_id"?: string | null,"front"?: string,"id"?: string,"kind"?: Database["public"]['Enums']["card_kind"],"source"?: Database["public"]['Enums']["task_source"],"source_ref"?: string | null,"topic_id"?: string,"user_id"?: string | null
                   }
                   Relationships: [
                     {
@@ -189,14 +209,14 @@ isOneToOne: false
                   ]
                 },"mistakes": {
                   Row: {
-                    "first_missed_at": string,"id": string,"last_answer_id": string | null,"last_missed_at": string,"note": string | null,"resolved": boolean,"resolved_at": string | null,"task_id": string,"times_missed": number,"user_id": string
+                    "due_at": string,"first_missed_at": string,"id": string,"last_answer_id": string | null,"last_missed_at": string,"note": string | null,"resolved": boolean,"resolved_at": string | null,"step": number,"streak": number,"task_id": string,"times_missed": number,"user_id": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"task_id": string,"times_missed"?: number,"user_id"?: string
+                    "due_at"?: string,"first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"step"?: number,"streak"?: number,"task_id": string,"times_missed"?: number,"user_id"?: string
                   }
                   Update: {
-                    "first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"task_id"?: string,"times_missed"?: number,"user_id"?: string
+                    "due_at"?: string,"first_missed_at"?: string,"id"?: string,"last_answer_id"?: string | null,"last_missed_at"?: string,"note"?: string | null,"resolved"?: boolean,"resolved_at"?: string | null,"step"?: number,"streak"?: number,"task_id"?: string,"times_missed"?: number,"user_id"?: string
                   }
                   Relationships: [
                     {
@@ -319,11 +339,29 @@ isOneToOne: false
                 }
           }
           Functions: {
-            "record_mistake":
+            "card_queue":
+{ Args: { "p_new_limit"?: number,"p_topic_ids"?: (string)[] }; Returns: {
+              "back": string,"data": Json,"difficulty": number,"due": string,"elapsed_days": number,"front": string,"id": string,"is_new": boolean,"kind": Database["public"]['Enums']["card_kind"],"lapses": number,"last_review": string,"learning_steps": number,"reps": number,"scheduled_days": number,"stability": number,"state": number,"topic_id": string
+            }[]
+                           },
+"deck_stats":
+{ Args: Record<PropertyKey, never>; Returns: {
+              "due_count": number,"new_count": number,"topic_id": string,"total": number
+            }[]
+                           },
+"new_cards_left_today":
+{ Args: { "p_limit"?: number }; Returns: number
+                           },
+"record_mistake":
 { Args: { "p_answer_id": string,"p_task_id": string }; Returns: undefined
                            },
 "resolve_mistake":
 { Args: { "p_task_id": string }; Returns: undefined
+                           },
+"review_summary":
+{ Args: { "p_new_limit"?: number }; Returns: {
+              "cards_due": number,"cards_new": number,"mistakes_due": number
+            }[]
                            },
 "server_time":
 { Args: Record<PropertyKey, never>; Returns: string
@@ -333,7 +371,7 @@ isOneToOne: false
                            }
           }
           Enums: {
-            "attempt_mode": "topic_test"|"exam","graded_by": "auto"|"self"|"ai","task_source": "cke"|"ai"|"own","task_type": "closed_single"|"closed_multi"|"true_false"|"matching"|"open_short"|"open_long"|"essay"|"code"|"sql"
+            "attempt_mode": "topic_test"|"exam","card_kind": "basic"|"formula"|"vocab"|"reading","graded_by": "auto"|"self"|"ai","task_source": "cke"|"ai"|"own","task_type": "closed_single"|"closed_multi"|"true_false"|"matching"|"open_short"|"open_long"|"essay"|"code"|"sql"
           }
           CompositeTypes: {
             [_ in never]: never
@@ -449,7 +487,7 @@ export type CompositeTypes<
 export const Constants = {
   "public": {
           Enums: {
-            "attempt_mode": ["topic_test", "exam"],"graded_by": ["auto", "self", "ai"],"task_source": ["cke", "ai", "own"],"task_type": ["closed_single", "closed_multi", "true_false", "matching", "open_short", "open_long", "essay", "code", "sql"]
+            "attempt_mode": ["topic_test", "exam"],"card_kind": ["basic", "formula", "vocab", "reading"],"graded_by": ["auto", "self", "ai"],"task_source": ["cke", "ai", "own"],"task_type": ["closed_single", "closed_multi", "true_false", "matching", "open_short", "open_long", "essay", "code", "sql"]
           }
         }
 } as const

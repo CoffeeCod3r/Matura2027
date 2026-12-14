@@ -6,7 +6,7 @@ import { compileMDX } from "next-mdx-remote/rsc";
 import { Suspense } from "react";
 import rehypeKatex from "rehype-katex";
 import remarkMath from "remark-math";
-import { ChevronLeft, ClipboardCheck, Clock } from "lucide-react";
+import { ChevronLeft, ClipboardCheck, Clock, Sparkles } from "lucide-react";
 import { lessonComponents } from "@/components/lesson/blocks";
 import { Button } from "@/components/ui/button";
 import { readLessonBody } from "@/lib/content/lessons";
@@ -86,6 +86,14 @@ async function Lesson({ params }: { params: Params }) {
             <ClipboardCheck aria-hidden /> Sprawdź się
           </Button>
         </form>
+        <Button
+          type="button"
+          variant="outline"
+          disabled
+          title="Generowanie fiszek przez AI pojawi się wkrótce"
+        >
+          <Sparkles aria-hidden /> Zrób fiszki z tej lekcji
+        </Button>
         <span className="text-sm text-muted-foreground">
           {taskCount === 0
             ? "Brak zadań z tego działu."
